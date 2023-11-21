@@ -1,0 +1,2 @@
+When it comes to automobiles, Maruti Suzuki has been a household name in India for decades. Known for their reliable and budget-friendly cars, they have always been the go-to choice for the average Indian consumer. But with the introduction of the [Nexa showroom](https://auricmotors.blogspot.com/2023/11/maruti-suzukis-premium-lineup-at-nexa.html), Maruti Suzuki has taken a significant leap into the premium car segment, where luxury meets affordability.
+![image](https://github.com/auricmotors/auricmotors/assets/151604716/6b51a618-9a7b-4cf1-938d-f4f00d5fd63f)
